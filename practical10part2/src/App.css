@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background: #24243e;
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+
+header h2 {
+  margin: 5px 0 18px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd166;
+}
+
+/* Home */
+.home {
+  background: linear-gradient(135deg, #dbeafe, #c4b5fd);
+  min-height: 430px;
+  text-align: center;
+  padding: 100px 20px;
+  color: #25245c;
+}
+
+.home h1 {
+  font-size: 38px;
+}
+
+.home h2 {
+  color: #7041bd;
+}
+
+.home p {
+  font-size: 18px;
+}
+
+.home-btn {
+  display: inline-block;
+  background: #5426a8;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 7px;
+  margin-top: 15px;
+}
+
+/* About */
+.about {
+  background: #d1fae5;
+  min-height: 430px;
+  padding: 65px 20px;
+}
+
+.about-box {
+  background: white;
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  border-left: 7px solid #059669;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px #a7cfc0;
+}
+
+.about h1 {
+  color: #047857;
+}
+
+.about h3 {
+  color: #059669;
+}
+
+.about p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+/* Courses */
+.courses {
+  background: #fff7ed;
+  min-height: 430px;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.courses h1 {
+  color: #c2410c;
+  margin-bottom: 35px;
+}
+
+.course-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.course-card {
+  background: white;
+  width: 220px;
+  padding: 25px 15px;
+  border-radius: 12px;
+  border-bottom: 5px solid #f97316;
+  box-shadow: 0 4px 12px #e8c9ac;
+}
+
+.course-card h2 {
+  color: #ea580c;
+}
+
+.course-card p {
+  line-height: 1.6;
+}
+
+/* Contact */
+.contact {
+  background: #cffafe;
+  min-height: 430px;
+  padding: 55px 20px;
+}
+
+.contact-box {
+  background: #164e63;
+  color: white;
+  max-width: 450px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.contact-box h1 {
+  color: #67e8f9;
+}
+
+.contact-box p {
+  font-size: 17px;
+  margin: 20px 0;
+}
+
+.contact-box button {
+  background: #06b6d4;
+  color: #083344;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Not Found */
+.notfound {
+  background: #fee2e2;
+  color: #991b1b;
+  min-height: 430px;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.notfound h1 {
+  font-size: 75px;
+  margin: 0;
+}
+
+.notfound a {
+  color: #991b1b;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #24243e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
